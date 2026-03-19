@@ -1,5 +1,5 @@
 ---
-name: skill-creator
+name: skill-scaffolder
 description: "This skill should be used when the user asks to create a new skill, build a skill, make a custom skill, develop a CLI skill, or wants to extend the CLI with new capabilities. Automates the entire s..."
 category: meta
 risk: safe

@@ -1,5 +1,5 @@
 ---
-name: anthropic-writer
+name: antigravity-writer
 description: "Guidelines for writing high-quality Antigravity skills and technical documentation following Anthropic's official style. Use when creating or refining skill instructions."
 ---
 
